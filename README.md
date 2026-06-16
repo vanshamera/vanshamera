@@ -69,5 +69,5 @@ Resume screening and analysis using NLP techniques.
 
 ---
 
-"Small progress every day compounds into remarkable results."## Hi there 👋
+> Small progress every day compounds into remarkable results.
 
