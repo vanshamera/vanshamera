@@ -1,7 +1,6 @@
-# Hi, I'm Vansh 👋
-
+<h1 align="center">Hi 👋, I'm Vansh Amera</h1>
+<h3 align="center">AI & Data Science Student | Python Developer | ML Enthusiast</h3>
 ## 🚀 About Me
-
 🎓 AI & Data Science Student
 
 💻 Passionate about:
@@ -17,7 +16,17 @@
 - Crack GATE
 
 ---
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vanshamera&show_icons=true&theme=dark)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanshamera&layout=compact&theme=dark)
+
+## 🔥 Current Focus
+
+- Building Data Science Projects
+- Learning Machine Learning
+- Improving Python Skills
+- Preparing for GATE
 ## 🛠️ Tech Stack
 
 - Python
