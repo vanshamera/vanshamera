@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Vansh 👋
 
-<!--
-**vanshamera/vanshamera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+🎓 AI & Data Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about:
+- Python Development
+- Data Analytics
+- Machine Learning
+- Artificial Intelligence
+
+🎯 Current Goals:
+- Build real-world AI projects
+- Master Data Science
+- Strengthen DSA & Problem Solving
+- Crack GATE
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SQL
+- Git
+- GitHub
+
+---
+
+## 📂 Featured Projects
+
+### 📊 Student Performance Analytics
+Analyze student performance data and generate insights using Python.
+
+### 🤖 AI Resume Analyzer
+Resume screening and analysis using NLP techniques.
+
+---
+
+## 📈 GitHub Goals
+
+✅ Build 20+ Projects
+
+✅ Contribute Daily
+
+✅ Learn Machine Learning
+
+✅ Build an Internship-Ready Portfolio
+
+---
+
+## 📫 Connect With Me
+
+📧 vanshamera20@gmail.com
+
+📍 Jaipur, India
+
+---
+
+"Small progress every day compounds into remarkable results."## Hi there 👋
+
